@@ -33,11 +33,11 @@
 
 | Name  | GitHub ID | Email | Role |
 | --- | --- | --- | --- |
-| Jen Chen | jenchen-dev | fa25231@bristol.ac.uk | Developer, Scrum Master  |
-| Shanley Chang | hyc-ib | xn25085@bristol.ac.uk | Developer, QA/Tester |
-| Yijia Chen | yijia0018-boop | hj25114@bristol.ac.uk | Developer, Visual Designer |
-| Yumeng Jiang | midnight7273 | ea25130@bristol.ac.uk | Developer, Game Designer |
-| Yufei Liu | Yufeifei123 | nq25048@bristol.ac.uk | Developer, Documentation |
+| Jen Chen | Developer, Scrum Master |
+| Shanley Chang | Developer, QA/Tester |
+| Yijia Chen | Developer, Visual Designer |
+| Yumeng Jiang | Developer, Game Designer |
+| Yufei Liu | Developer, Documentation |
 
 ------------------
 
