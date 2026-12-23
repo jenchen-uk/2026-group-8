@@ -1,4 +1,9 @@
 # 2026-group-8
+
+**My role (Jen Chen)**: Developer & Scrum Master. In a 5-person University of Bristol team project (COMSM0166), I organised task allocation and tracked sprint progress, and contributed to project documentation. On the game side, I built the UI layer: screen rendering, menu/pause pages and scene transitions. I also integrated components written by teammates (ball, scoring system, bricks, paddle) into a working game. Built with JavaScript and p5.js.
+
+------------------
+
 ## Our Game - CODE_BREAKER
 > **⚔️Conquer the shadow and outplay your rivals to become the ultimate Code Breaker⚔️**
 
