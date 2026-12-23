@@ -32,7 +32,7 @@
 <br/>
 
 | Name  | Role |
-| --- | --- | --- | --- |
+| --- | --- |
 | Jen Chen | Developer, Scrum Master |
 | Shanley Chang | Developer, QA/Tester |
 | Yijia Chen | Developer, Visual Designer |
